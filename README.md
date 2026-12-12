@@ -31,8 +31,9 @@ the directory as-is.
 
 ## Releases
 
-Every push to `main` is deployed automatically by the Workers project's
-GitHub integration; pull requests get a preview URL.
+Every push to `main` runs `.github/workflows/deploy.yml`, which publishes
+`public/` with `wrangler deploy` (shared `worker-deploy.yml` of
+`fikua-ci-workflows`, fikua-docs ADR 0019).
 
 ## Architecture decisions
 
